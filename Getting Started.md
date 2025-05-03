@@ -1,4 +1,4 @@
-# The Bare Minimum
+# Getting Started
 
 To get started with XPU, you just need to add the following mod extension to your XenotypeDef node:
 
