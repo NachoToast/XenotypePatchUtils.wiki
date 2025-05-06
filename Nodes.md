@@ -43,9 +43,15 @@ Fails if the gene is already in the gene list.
 
 # \<addFirst\>
 
-Tries to add the first gene from the list that exists in the game.
+Tries to add the first gene from the list that exist in the game.
 
 Fails if none of the genes exist in the game, or if any of the genes are already in the gene list.
+
+# \<addAll\>
+
+Tries to add all of the genes from the list that exist in the game.
+
+Fails if any of them are already in the gene list.
 
 # \<addBest\>
 
